@@ -13,8 +13,8 @@ TagManager:
   - UI
   - NPC
   - Player
-  - 
-  - 
+  - Back
+  - Front
   - 
   - 
   - 
@@ -43,7 +43,4 @@ TagManager:
     locked: 0
   - name: NPC
     uniqueID: 2343687505
-    locked: 0
-  - name: UI
-    uniqueID: 3143032385
     locked: 0
