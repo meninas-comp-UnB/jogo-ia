@@ -32,4 +32,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/ScreensUI/AboutGame.unity
     guid: 8e0163400399fb947b79fd2a16a6eac6
+  - enabled: 1
+    path: Assets/Scenes/ScreensUI/Advisor.unity
+    guid: 938ba338e57acd5478738371385c56ff
   m_configObjects: {}

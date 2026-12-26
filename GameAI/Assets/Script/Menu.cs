@@ -35,6 +35,11 @@ public class MenuManager : MonoBehaviour
         SceneManager.LoadScene("Creators");
     }
 
+    public void GoToAdvisor()
+    {
+        SceneManager.LoadScene("Advisor");
+    }
+
 
     public void QuitGame()
     {
